@@ -1,0 +1,83 @@
+[
+  {
+    "id": "1",
+    "title": "FBLA State Leadership Conference",
+    "date": "2025-03-15",
+    "time": "9:00 AM",
+    "location": "Salt Lake City Convention Center",
+    "description": "Annual FBLA State Leadership Conference featuring workshops, competitions, and networking opportunities.",
+    "category": "conference",
+    "color": "#007AFF"
+  },
+  {
+    "id": "2",
+    "title": "Leadership Workshop",
+    "date": "2025-03-20",
+    "time": "2:00 PM",
+    "location": "Room 301",
+    "description": "Interactive workshop on developing leadership skills and effective team management.",
+    "category": "workshop",
+    "color": "#34C759"
+  },
+  {
+    "id": "3",
+    "title": "Networking Mixer",
+    "date": "2025-03-22",
+    "time": "6:00 PM",
+    "location": "Grand Ballroom",
+    "description": "Connect with fellow FBLA members, alumni, and industry professionals.",
+    "category": "networking",
+    "color": "#FF9500"
+  },
+  {
+    "id": "4",
+    "title": "Business Plan Competition Deadline",
+    "date": "2025-03-25",
+    "time": "11:59 PM",
+    "location": "Online Submission",
+    "description": "Final deadline for submitting your business plan for the annual competition.",
+    "category": "deadline",
+    "color": "#FF3B30"
+  },
+  {
+    "id": "5",
+    "title": "Awards Ceremony",
+    "date": "2025-03-28",
+    "time": "7:00 PM",
+    "location": "Main Auditorium",
+    "description": "Celebrate the achievements of FBLA members and recognize outstanding contributions.",
+    "category": "ceremony",
+    "color": "#AF52DE"
+  },
+  {
+    "id": "6",
+    "title": "Chapter Meeting",
+    "date": "2025-04-01",
+    "time": "3:30 PM",
+    "location": "Chapter Room",
+    "description": "Monthly chapter meeting to discuss upcoming events and initiatives.",
+    "category": "meeting",
+    "color": "#5856D6"
+  },
+  {
+    "id": "7",
+    "title": "Career Fair",
+    "date": "2025-04-05",
+    "time": "10:00 AM",
+    "location": "Exhibition Hall",
+    "description": "Meet with potential employers and learn about career opportunities in business.",
+    "category": "career",
+    "color": "#FF2D55"
+  },
+  {
+    "id": "8",
+    "title": "Fundraising Event",
+    "date": "2025-04-10",
+    "time": "5:00 PM",
+    "location": "School Cafeteria",
+    "description": "Help raise funds for the chapter's activities and community service projects.",
+    "category": "fundraiser",
+    "color": "#32D74B"
+  }
+]
+
